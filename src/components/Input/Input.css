@@ -1,0 +1,29 @@
+form {
+  width: 100%;
+  border-radius: 12px;
+  position: relative;
+}
+
+.todoInput {
+  width: 290px;
+  border-radius: 25px;
+  background-color: #f2f2f2;
+  padding: 10px 15px;
+  border: none;
+  outline: none;
+  padding-right: 95px;
+}
+
+.todoBtn {
+  border: none;
+  outline: none;
+  position: absolute;
+  right: 0;
+  top: 0;
+  padding: 10px 30px;
+  font-size: 14px;
+  border-radius: 25px;
+  background-color: #ff6b3d;
+  color: #fff;
+  cursor: pointer;
+}

@@ -1,0 +1,36 @@
+li {
+  width: 290px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 7px 15px;
+  border: 1px solid #c1c0c0;
+  border-radius: 25px;
+  position: relative;
+}
+
+li .todoCheck {
+  position: absolute;
+  top: 11px;
+  left: 11px;
+  width: 17px;
+  height: 17px;
+  border-radius: 50%;
+}
+
+
+li .todoValueText {
+  font-size: 15px;
+  color: #333333;
+  margin-left: 20px;
+}
+
+li .inputValueBtn {
+  border: none;
+  outline: none;
+  background-color: #fff;
+  color: #333333;
+  cursor: pointer;
+  font-size: 12px;
+  font-weight: 700;
+}
